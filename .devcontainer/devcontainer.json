@@ -1,4 +1,4 @@
-{
+"ghcr.io/nikiforovall/devcontainer-features/dotnet-csharpier:1": {}{
 	"name": "Code - OSS",
 	"build": {
 		"dockerfile": "Dockerfile"
